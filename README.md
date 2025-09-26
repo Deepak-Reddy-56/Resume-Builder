@@ -2,10 +2,6 @@
 
 A modern, professional resume builder with Big 4 company quality standards. Create stunning resumes with real-time preview, advanced validation, and professional PDF export.
 
-![Resume Builder Preview](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
-![Version](https://img.shields.io/badge/Version-2.0.0-orange)
-
 ## ✨ Features
 
 ### 🎨 **Professional Design**
@@ -174,10 +170,6 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 6. Push: `git push origin feature/amazing-feature`
 7. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - **Bootstrap** for the responsive framework
@@ -201,7 +193,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] AI-powered content suggestions
 
 ---
-
-**Made with ❤️ for professionals who want to stand out**
 
 ⭐ **Star this repository if you found it helpful!**
