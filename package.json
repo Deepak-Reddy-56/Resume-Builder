@@ -1,0 +1,63 @@
+{
+  "name": "professional-resume-builder",
+  "version": "2.0.0",
+  "description": "A modern, professional resume builder with Big 4 company quality standards",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000",
+    "dev": "npx live-server --port=8000",
+    "build": "echo 'No build process needed - static files'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "resume-builder",
+    "professional",
+    "pdf",
+    "career",
+    "job",
+    "employment",
+    "big4",
+    "consulting",
+    "frontend",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/professional-resume-builder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/professional-resume-builder/issues"
+  },
+  "homepage": "https://github.com/yourusername/professional-resume-builder#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
